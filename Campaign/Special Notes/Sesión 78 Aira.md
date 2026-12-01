@@ -7,7 +7,7 @@ Tiene información: liberaron [[Elaria]] y los elfos están recuperando el bosqu
 Tiene una varita con 3 cargas de [[Sending]] (comunicarse a cualquier distancia mientras estén en el mismo plano). Ya gastó 1: le quedan 2.
 
 ## Comunidad
-El hongo de la [[Fungi Living Armor]]. Nombre provisorio: Comunidad.
+[[Comunidad]]: el hongo de la [[Fungi Living Armor]]. Nombre provisorio: Comunidad.
 Es un hive mind que quiere agarrar terreno y crecer, agarrando el mundo. Orren no le importa.
 
 ## Escena del vivero

@@ -14,15 +14,7 @@ El [[Gulthias Blight]] era el [[árbol siempre helado|árbol blanco]] del [[Orde
 El cetro (ver [[Orren el putrefacto]]) es el argumento para que en esta zona empiecen a aparecer todo tipo de undeads: los trae posiblemente de tiempos lejanos. Cuando tenga los 3 items podría incluso traerlos de otras dimensiones.
 
 ## Aliento de Orren
-Lo bautizan así los enanos al sentirlo. Una zona donde el aire mismo es oscuro: un polvo que los hace alucinar negativamente, muy fuerte. Misma estrategia que en [[Elaria]] y con el dragón: un área con un efecto, que además funciona narrativamente.
-
-- **Cobertura:** el efecto no ocurre si están en una cueva o bien cubiertos.
-- **Salvación de Constitución** (fortaleza), una vez por día: si la pasan, salvan el día y no tienen los efectos.
-- **Si fallan**, tienen alucinaciones muy fuertes:
-	- Tienen que tirar dados para no perderse al caminar.
-	- Escuchan voces.
-	- Escuchan enemigos aunque no los haya.
-- **Uso narrativo:** muchos NPCs se pierden o se van.
+Ver [[Aliento de Orren]].
 
 ## Jungla interna
 Cerca de Orren, adentro de las montañas y muy antiintuitivamente, una zona de jungla interna: como un Jurassic Park underdark. Pueden elegir por dónde ir.

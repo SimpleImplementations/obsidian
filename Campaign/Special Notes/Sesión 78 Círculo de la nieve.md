@@ -39,7 +39,7 @@ Elijan lo que elijan, el camino es tranquilo, pero todo es cada vez más necrom�
 > El camino es tranquilo, demasiado: las hojas secas y los gusanos aplastados se retuercen un instante después de morir, la carne de las raciones se pudre en un día y al amanecer el equipaje aparece cubierto de un liquen blanco que nadie vio crecer. Junto al sendero yace un yak muerto, con los ojos ya secos, y sus costillas suben y bajan como si todavía respirara.
 
 ### 1 Lago Helado
-Van a ver la ciudad completamente arrasada. No pueden quedarse ni descansar: [[Tierra de Orren#Aliento de Orren|Aliento de Orren]] (candidato; no afecta si están en una cueva o bien cubiertos).
+Van a ver la ciudad completamente arrasada. No pueden quedarse ni descansar: [[Aliento de Orren]] (candidato; no afecta si están en una cueva o bien cubiertos).
 
 En las ruinas, el Jarl ([[Ulfgar Dientelobo]]) dejó algo para [[Lucke]]:
 - **[Horn of Valhalla](https://www.dndbeyond.com/magic-items/5414-horn-of-valhalla)** de plata (Rare, 2014): con una acción invoca 2d4+2 berserkers a 60 ft, por 1 hora o hasta 0 HP. Se recarga en 7 días. Sin requisito: los berserkers son amistosos y siguen sus órdenes.
@@ -73,7 +73,7 @@ Ven la división entre la putrefacción y el aire puro del mar: a la necromancia
 > A medida que se acercan a la costa, el olor dulce de la podredumbre se corta de golpe contra el viento salado del Mar de Escarcha, como si una línea invisible separara dos mundos. Las olas rompen limpias y vivas; pero allí donde el mar se congela, el hielo tiene un tinte gris enfermizo, y bajo su superficie se adivinan sombras quietas que no deberían estar ahí.
 
 ### 21 Costa
-En un momento no van a poder evitar entrar a la zona del [[Tierra de Orren#Aliento de Orren|Aliento de Orren]], y caemos en la misma disyuntiva: arriba o abajo (31 / 32).
+En un momento no van a poder evitar entrar a la zona del [[Aliento de Orren]], y caemos en la misma disyuntiva: arriba o abajo (31 / 32).
 
 ### 22 Hielo
 - **Frío extremo:** una vez por día, salvación de **Constitución** CD 15 sin equipo para el frío (los que tienen resistencia al frío pasan solos).
