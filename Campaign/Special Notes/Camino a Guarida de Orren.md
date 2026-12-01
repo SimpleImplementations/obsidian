@@ -20,7 +20,7 @@ Ojo: en [[Sesión 78 Círculo de la nieve]], si van a la Mina (13) les dicen que
 - Si sale bien, ve el camino ella sola y les indica. Les puede decir bien el camino; si están afuera, mucho más en distancia.
 
 ## Agua del Pozo de Agua Oscura
-El Pozo de Agua Oscura del [[Orden del Círculo de la nieve|Círculo]] ("quien beba de él puede tener un sueño profético, no siempre benigno"). Cuanto más toman, más precisión van teniendo. El elfo que va con ellos (nombre pendiente) se los explica:
+El Pozo de Agua Oscura del [[Orden del Círculo de la nieve|Círculo]] ("quien beba de él puede tener un sueño profético, no siempre benigno"). Cuanto más toman, más precisión van teniendo. [[Erevan]], el elfo que va con ellos, se los explica:
 
 > "La primera vez el agua te muestra poco, imágenes sueltas que no sabés dónde poner. Pero uno se va acostumbrando. Cada vez que la tomás, ves un poco más, y más claro."
 

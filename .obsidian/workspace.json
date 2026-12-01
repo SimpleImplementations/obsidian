@@ -4,109 +4,66 @@
     "type": "split",
     "children": [
       {
-        "id": "8e09368cc4b46568",
+        "id": "af86900a9820a726",
         "type": "tabs",
         "children": [
           {
-            "id": "1d050b11dd79a112",
+            "id": "4cc422a32433ec20",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign/Characters/Briella.md",
+                "file": "Campaign/Sesiones/Sesión 78.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Briella"
+              "title": "Sesión 78"
             }
           },
           {
-            "id": "b6ed3cd5aa286a8a",
+            "id": "890b4024206c07ff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign/Sesiones/Sesión 75.md",
+                "file": "Campaign/Special Notes/Sesión 78 Ardyn.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sesión 75"
+              "title": "Sesión 78 Ardyn"
             }
           },
           {
-            "id": "6915a3f591088044",
+            "id": "5a080ecb58ec3d05",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign/Sesiones/Sesión 76.md",
+                "file": "Campaign/Special Notes/Sesión 78 Aira.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sesión 76"
+              "title": "Sesión 78 Aira"
             }
           },
           {
-            "id": "da2ce3424efa91d6",
+            "id": "9afc4fb0f4487ae2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaign/Sesiones/Sesión 77.md",
+                "file": "Campaign/Special Notes/Sesión 78 Círculo de la nieve.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sesión 77"
-            }
-          },
-          {
-            "id": "ca7ad770633050b2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign/Characters/Brisa Stats.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Brisa Stats"
-            }
-          },
-          {
-            "id": "27d4da81669bf9b9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign/Characters/Dunar Dorin.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Dunar Dorin"
-            }
-          },
-          {
-            "id": "9f2220fd243ad86d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaign/Creatures/Gulthias Blight.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Gulthias Blight"
+              "title": "Sesión 78 Círculo de la nieve"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -164,8 +121,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -274,16 +230,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "d3590acc4ee1bf00",
+  "active": "4cc422a32433ec20",
   "lastOpenFiles": [
-    "Campaign/Places/Orden del Círculo de la nieve.md",
-    "Campaign/Characters/Briella.md",
+    "Campaign/Special Notes/Sesión 78 Círculo de la nieve.md",
+    "Campaign/Sesiones/Sesión 78.md",
+    "Campaign/Special Notes/Sesión 78 Aira.md",
+    "Campaign/Special Notes/Sesión 78 Ardyn.md",
+    "Campaign/Images/calmela.png",
+    "Campaign/Images/dunar-dorin-warrior.png",
+    "Campaign/Images/dungeon-banshee.png",
+    "Campaign/Images/converted-elven-sylvaine.png",
+    "Campaign/Images/mapa-sesiones-underdark.png",
+    "Campaign/Sesiones/Sesiones.md",
+    "Campaign/Sesiones/Sesión 77.md",
+    "Campaign/Creatures/Gulthias Blight.md",
+    "Campaign/Characters/Dunar Dorin.md",
+    "Campaign/Characters/Brisa Stats.md",
     "Campaign/Sesiones/Sesión 76.md",
     "Campaign/Sesiones/Sesión 75.md",
-    "Campaign/Characters/Brisa Stats.md",
+    "Campaign/Characters/Briella.md",
+    "Campaign/Places/Orden del Círculo de la nieve.md",
     "Campaign/Characters/Brisa Ignar.md",
-    "Campaign/Characters/Dunar Dorin.md",
-    "Campaign/Creatures/Gulthias Blight.md",
     "Campaign/Combates/Combate contra Coverted Troll.md",
     "Campaign/Creatures/Converted Goblin. Bone Creaper.md",
     "Campaign/Creatures/Converted Troll.md",
@@ -295,13 +262,6 @@
     "Campaign/Sesiones/Sesión 74.md",
     "Campaign/Places/Lago Helado.md",
     "Campaign/Sesiones/Sesión 3.md",
-    "Campaign/Characters/Aliraen Glaciel.md",
-    "Campaign/Characters/Player Characters/Aira.md",
-    "Campaign/Sesiones/Sesión 14.md",
-    "D&D 5e 2024 Rules/03) Monsters/Lich.md",
-    "Untitled.md",
-    "Campaign/Lore/La Manada.md",
-    "Campaign/Sesiones/Sesión 17.md",
     "Pasted image 20260929193112.png"
   ]
 }

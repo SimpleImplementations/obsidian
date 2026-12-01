@@ -26,7 +26,7 @@ Mapa con los caminos en [[Tierra de Orren]].
 	- 31 y 32 terminan derivando en la otra opción: si se meten por abajo o siguen por arriba, al final se juntan.
 
 Disyuntiva 1 / 2, los NPCs ya tienen preferencia:
-- **Quieren ir al norte (2):** [[Enanos Tromvas|enanos]] (menos Dunar), [[Briella]], [[Brisa Ignar|Brisa]], los [[Hechiceros de Bulzar|hechiceros]], [[Delaken]] y el elfo.
+- **Quieren ir al norte (2):** [[Enanos Tromvas|enanos]] (menos Dunar), [[Briella]], [[Brisa Ignar|Brisa]], los [[Hechiceros de Bulzar|hechiceros]], [[Delaken]] y [[Erevan]].
 - **Quieren ir a Lago Helado (1):** el resto: [[Guerreros Vallestad|humanos de Vallestad]], [[Dunar Dorin|Dunar]] y [[Clerigos Vallestad|clérigos de Vallestad]].
 
 ### Camino (1 y 2)
@@ -95,7 +95,7 @@ Para cuando estén en las montañas (no antes):
 > Bajo la nieve corren venas blancas, finas como escarcha, con un leve brillo verde por dentro. No importa cuánto avancen ni hacia dónde giren: todas apuntan hacia el mismo lado.
 
 ## NPCs
-- **NPC trash** (guerreros humanos, guerreros enanos, clérigos, hechiceros y el elfo): tienen que tener alta chance de morir. Se juega distinto, con dados.
+- **NPC trash** (guerreros humanos, guerreros enanos, clérigos, hechiceros y [[Erevan]]): tienen que tener alta chance de morir. Se juega distinto, con dados.
 - **NPCs importantes** ([[Dunar Dorin|Dunar]], [[Briella]], [[Brisa Ignar|Brisa]]): se manejan diferente, pero tiene que pasar al menos algo interesante con cada uno.
 
 ## Time Skip
