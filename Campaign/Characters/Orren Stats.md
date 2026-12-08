@@ -6,7 +6,7 @@ size: Medium
 type: Undead
 subtype: Wizard
 alignment: Neutral Evil
-initiative: "+17"
+initiative: "+20"
 ac: 20
 hp: 315
 speed: "30 ft."

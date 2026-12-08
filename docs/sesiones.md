@@ -18,17 +18,12 @@ Semi NPC:
 [[Lenzo]]:
 [[Lairtou]]:
 [[Lucke]]:
-
-#### Aira
 [[Aira]]:
-
-#### Ardyn
-[[Ardyn]]:
 
 # postmortem
 ```
 
-Si las escenas se alargan, separarlas en notas propias en `Special Notes/` (`Sesión <N> <Grupo>`, p. ej. `Sesión 78 Aira`), enlazadas desde Escenas; cada una con su `## Time Skip` solo para reglas. Desde la sesión 78 la party va en tres historias separadas (Círculo de la nieve, Aira, Ardyn); Delaken ya no juega y queda como semi NPC. Ajustar las Escenas si cambia el grupo.
+Si las escenas se alargan, separarlas en notas propias en `Special Notes/` (`Sesión <N> <Grupo>`, p. ej. `Sesión 78 Aira`), enlazadas desde Escenas; cada una con su `## Time Skip` solo para reglas. En las sesiones 78–79 la party fue en tres historias separadas (Círculo de la nieve, Aira, Ardyn). Desde la 80 es un solo grupo: Aira se unió al Círculo en la Tumba de Haldor y Ardyn murió (no se lo incluye más). Delaken ya no juega y queda como semi NPC. Ajustar las Escenas si cambia el grupo.
 
 ## Índice
 

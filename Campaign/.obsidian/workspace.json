@@ -8,73 +8,73 @@
         "type": "tabs",
         "children": [
           {
-            "id": "df2ffb5fa4f1a4e1",
+            "id": "00e27aa499383af7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sesiones/Sesión 75.md",
+                "file": "Sesiones/Sesión 80.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Sesión 75"
+              "title": "Sesión 80"
             }
           },
           {
-            "id": "d76b75572612c1e2",
+            "id": "5e7798df77f3b160",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sesiones/Sesión 76.md",
+                "file": "Places/Cueva Tierra de Orren.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Sesión 76"
+              "title": "Cueva Tierra de Orren"
             }
           },
           {
-            "id": "2c5eaee83e3c6502",
+            "id": "b6e85d66b92a8037",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sesiones/Sesión 77.md",
+                "file": "Combates/Combate Goliath Primigenio.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Sesión 77"
+              "title": "Combate Goliath Primigenio"
             }
           },
           {
-            "id": "2d94dbce403bbb0c",
+            "id": "0955190c3127754d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sesiones/Sesión 79.md",
+                "file": "Creatures/Converted Goliath Ascendant.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Sesión 79"
+              "title": "Converted Goliath Ascendant"
             }
           },
           {
-            "id": "bad61f87acf22360",
+            "id": "01def3b4478bbc8d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Places/Aliento de Orren.md",
+                "file": "Creatures/Converted Primordial Goliath.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Aliento de Orren"
+              "title": "Converted Primordial Goliath"
             }
           },
           {
@@ -91,8 +91,7 @@
               "title": "Tierra de Orren"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -151,7 +150,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 375.5
+    "width": 200
   },
   "right": {
     "id": "6f1ad780388b1abd",
@@ -215,7 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sesiones/Sesión 79.md",
+                "file": "Sesiones/Sesión 80.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -244,25 +243,31 @@
       "obsidian-5e-statblocks:Open Creature pane": false
     }
   },
-  "active": "2d94dbce403bbb0c",
+  "active": "00e27aa499383af7",
   "lastOpenFiles": [
-    "Characters/Player Characters/Aira Verdant.md.tmp.428408.b0d1df42df4d",
-    "Characters/Player Characters/Aira Verdant.md.tmp.428408.0da880cb8c9c",
-    "Characters/Player Characters/Aira Verdant.md.tmp.428408.bac4b2f50b3f",
-    "Sesiones/Sesión 79.md.tmp.420171.2f4405c649a7",
-    "Sesiones/Sesión 79.md.tmp.420171.e0137ab8d924",
-    "Characters/Player Characters/Aira Verdant.md.tmp.428408.9fe592e6d8fd",
-    "Sesiones/Sesión 79.md.tmp.420171.f23712907dfa",
-    "Sesiones/Sesión 79.md.tmp.420171.15981e244bd8",
-    "Characters/Player Characters/Aira Verdant.md.tmp.428408.8148da88ec66",
+    "Sesiones/Sesión 80.md.tmp.3247722.b6419c9b81d0",
+    "Creatures/sed9Pr0nD",
+    "Creatures/Converted Giant Spider.md",
+    "Places/Cueva Tierra de Orren.md",
+    "Combates/Combate Goliath Primigenio.md",
+    "Combates/Combate Goliath Primigenio.md.tmp.3151915.09b265ebf978",
+    "Creatures/Converted Primordial Goliath.md",
+    "Creatures/Converted Goliath Ascendant.md",
     "Characters/Player Characters/Aira Verdant.md",
-    "Sesiones/Sesión 79.md.tmp.420171.292742c8f64f",
+    "Combates/Combate Goliath Primigenio.md.tmp.3151915.996b35f2c77a",
+    "Creatures/Converted Goliath Ascendant.md.tmp.3151915.78da09a24730",
+    "Creatures/Converted Primordial Goliath.md.tmp.3151915.2dcfabb0075b",
+    "Characters/Player Characters/Aira Verdant.md.tmp.3244306.b2ca7091dc7a",
+    "Sesiones/Sesión 80.md",
+    "Places/Tierra de Orren.md",
+    "Places/Cueva Tierra de Orren.md.tmp.3151915.0540f44eeee3",
+    "Places/Cueva Tierra de Orren.md.tmp.3151915.b6ffcfd8a727",
+    "Sesiones/Sesión 80.md.tmp.3151915.eca9754fcdb1",
+    "Places/Cueva Tierra de Orren.md.tmp.3151915.044821579367",
+    "Sesiones/Sesión 79.md",
     "Sesiones/Sesión 77.md",
-    "Sesiones/Sesión 79.md.tmp.420171.aab957d57a7b",
     "Sesiones/Sesión 78.md",
     "Places/Aliento de Orren.md",
-    "Sesiones/Sesión 79.md",
-    "Places/Tierra de Orren.md",
     "Lore/Comunidad.md",
     "Sesiones/Sesión 76.md",
     "Special Notes/Sesión 78 Círculo de la nieve.md",
@@ -278,12 +283,6 @@
     "Creatures/Converted Allosaurus.md",
     "Creatures/Converted Tyrannosaurus Rex.md",
     "Sesiones/Sesión 75.md",
-    "Creatures/Tree Blight.md",
-    "Characters/Guerreros Vallestad.md",
-    "Characters/Enanos Tromvas.md",
-    "Characters/Guerreros Enanos grupo.md",
-    "Characters/Hechiceros grupo.md",
-    "Characters/Clerigos grupo.md",
     "Images/tromvas-mapa.png",
     "Jardines Frostborn.png",
     "tabaxi image.png",
